@@ -1,0 +1,12 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+mlxtend>=0.23
+streamlit>=1.45
+altair>=5.5
+yfinance>=0.2.50
+lxml>=5
+requests>=2.31
+pytest>=8
