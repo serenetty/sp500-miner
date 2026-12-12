@@ -140,9 +140,3 @@ défensives (volatilité 24 %, bêta 0,5), croissance très volatile (60 %, bêt
 - **Une seule période** (5 ans, dont le marché baissier de 2022) : corrélations et rendements varient selon les régimes.
 - **Simplifications** : Sharpe sans taux sans risque ; secteurs équipondérés (l'indice pondère par la capitalisation).
 - **Descriptif, pas prédictif** : les règles décrivent des mouvements simultanés, connus seulement à la clôture.
-
-## Auteurs
-
-- NOM Prénom — classe
-- NOM Prénom — classe
-- NOM Prénom — classe
