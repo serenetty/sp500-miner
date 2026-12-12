@@ -30,7 +30,7 @@ Chaque page de l'application explique ce qu'elle montre (encadrés « À retenir
 Prérequis : **Python ≥ 3.10**.
 
 ```bash
-git clone https://github.com/SirineZanina/sp500-miner.git
+git clone https://github.com/serenetty/sp500-miner.git
 cd sp500-miner
 python -m venv .venv
 source .venv/bin/activate          # Windows : .venv\Scripts\activate
